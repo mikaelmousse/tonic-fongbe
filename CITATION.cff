@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below"
+title: "ToNiC: measuring and modelling tonal annotation noise for frugal Fongbe ASR"
+type: software
+authors:
+  - family-names: "MOUSSE"
+    given-names: "Ange Mikaël"
+license: MIT
+repository-code: "https://github.com/mikaelmousse/tonic-fongbe"
+date-released: "2026-12-16"
+keywords: [Fongbe, tonal languages, ASR, CTC, label noise, low-resource]
