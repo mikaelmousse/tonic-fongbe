@@ -1,4 +1,4 @@
-# ToNiC — tonal annotation noise and frugal ASR for Fongbe
+# ToNiC - tonal annotation noise and frugal ASR for Fongbe
 
 Code, splits and results for *Measuring and modelling tonal annotation noise for frugal Fongbe ASR*.
 Everything runs on CPU (2 cores, 8 GB RAM); no GPU is needed.
